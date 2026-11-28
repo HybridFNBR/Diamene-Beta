@@ -111,6 +111,238 @@
     "namespace": "fn",
     "accountId": "epic",
     "creatorName": "Epic",
+    "mnemonic": "ref_settings_hero_20261125_e295881b",
+    "linkType": "Reference",
+    "metadata": {
+      "ref_id": "playlist_hypewhale",
+      "hero_background_image_urls": {
+        "url": "https://cdn2.unrealengine.com/dot-aspot-FNBR_43-11_HypeWhale_KeyArt_HeroSpot_1920x1080-a37c0b40.png"
+      },
+      "hero_tagline": "THE END HAS NEVER SOUNDED SO GOOD",
+      "hero_video_vuid": "fiMTqIiuTpUwcQLNGe",
+      "ref_type": "ExperienceLink",
+      "video_vuid": "fiMTqIiuTpUwcQLNGe",
+      "disable_discovery_features": [
+        "ALLWRITES"
+      ],
+      "rating_override_link": "playlist_hypewhale",
+      "alt_hero_tagline": {
+       "de": "DAS ENDE HAT SICH NOCH NIE SO GUT ANGEH\u00d6RT",
+        "ru": "\u0424\u0418\u041d\u0410\u041b \u0415\u0429\u0401 \u041d\u0418\u041a\u041e\u0413\u0414\u0410 \u041d\u0415 \u0417\u0412\u0423\u0427\u0410\u041b \u0422\u0410\u041a \u0425\u041e\u0420\u041e\u0428\u041e",
+        "ko": "\ub9c8\uc9c0\ub9c9 \uc5ec\uc6b4\uae4c\uc9c0, \uc644\ubcbd\ud558\uac8c",
+        "zh-hant": "\u843d\u5e55\u4e4b\u58f0 \u7a7a\u524d\u7edd\u5531",
+        "zh-hans": "\u7d42\u7d50\u6642\u523b \u8f5f\u7136\u594f\u97ff",
+        "pt-BR": "O FIM, EM ALTO E BOM SOM",
+        "it": "LA FINE NON HA MAI SUONATO COS\u00cc BENE",
+        "fr": "LA FIN N'A JAMAIS AUSSI BIEN SONN\u00c9",
+        "es": "EL FIN NUNCA SON\u00d3 TAN BIEN",
+        "ar": "\u0646\u0647\u0627\u064a\u0629 \u062a\u0637\u0631\u0628 \u0644\u0647\u0627 \u0627\u0644\u0622\u0630\u0627\u0646",
+        "vi": "H\u1ed2I K\u1ebeT TH\u0102NG HOA H\u01a0N BAO GI\u1edc H\u1ebeT",
+        "th": "\u0e1a\u0e17\u0e2a\u0e23\u0e38\u0e1b\u0e17\u0e35\u0e48\u0e22\u0e34\u0e48\u0e07\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e40\u0e17\u0e48\u0e32\u0e17\u0e35\u0e48\u0e40\u0e04\u0e22\u0e21\u0e35\u0e21\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e23\u0e2d\u0e04\u0e38\u0e13\u0e2d\u0e22\u0e39\u0e48",
+        "ja": "\u53f2\u4e0a\u6700\u9ad8\u306e\"\u30e9\u30b9\u30c8\"\u304c\u5f85\u3063\u3066\u3044\u308b",
+        "id": "SUNGGUH AKHIR YANG MEMANJAKAN TELINGA",
+        "pl": "KONIEC NIGDY NIE BRZMIA\u0141 TAK DOBRZE",
+        "es-419": "EL FIN NUNCA SON\u00d3 TAN BIEN",
+        "tr": "SON H\u0130\u00c7 BU KADAR G\u00dcZEL OLMAMI\u015eTI"
+      }
+    },
+    "version": 1,
+    "active": true,
+    "disabled": false,
+    "created": "2026-11-25T19:53:41.737Z",
+    "published": "2026-11-25T19:53:41.737Z",
+    "updated": "2026-11-28T19:55:00.907Z",
+    "descriptionTags": [
+      "dot-aspot",
+      "hero-generated"
+    ],
+    "moderationStatus": "Unmoderated",
+    "lastActivatedDate": "2026-11-25T19:53:41.743Z",
+    "discoveryIntent": "PUBLIC",
+    "linkState": "LIVE"
+  },
+  {
+    "namespace": "fn",
+    "accountId": "epic",
+    "creatorName": "Epic",
+    "mnemonic": "playlist_hypewhale",
+    "linkType": "BR:Playlist",
+    "metadata": {
+      "encryption_guids_download_only": [
+        "399B2838F9A437B018511D8933F94DBC",
+        "0E431E5FAEFA470CDAED179883DC5798"
+      ],
+      "required_content": {
+        "server": {},
+        "client": {
+          "verse_paths": [
+            "/Fortnite.com/GameFeatures/BRRoot"
+          ]
+        }
+      },
+      "image_url": "https://cdn2.unrealengine.com/cdn-uploader-EN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_-1920x1080-4bdfa74b.jpg",
+      "image_urls": {
+        "url_s": "https://cdn2.unrealengine.com/cdn-uploader-EN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_-480x270-adbf8132.jpg",
+        "url_m": "https://cdn2.unrealengine.com/cdn-uploader-EN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_-640x360-71a96bcf.jpg",
+        "url": "https://cdn2.unrealengine.com/cdn-uploader-EN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_-1920x1080-4bdfa74b.jpg"
+      },
+      "mode_settings_background_image_urls": {
+        "url": "https://cdn2.unrealengine.com/cdn-uploader-FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_Options_-1280x1080-6252cbd5.png"
+      },
+      "title": "OUT OF TIME",
+      "matchmaking": {
+        "override_playlist": "playlist_hypewhale"
+      },
+      "encryption_guids": [
+        "33E8E47E3A88A85EEDD44729D243E114"
+      ],
+      "alt_image_urls": {
+        "de": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-DE_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-5f9f9f4c.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-DE_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-5800ac17.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-DE_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-bf96294c.jpg"
+        },
+        "ru": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-RU_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-d20a5c8a.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-RU_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-759136e9.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-RU_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-158c03c3.jpg"
+        },
+        "ko": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-KR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-963c9933.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-KR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-a8296a17.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-KR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-66647bda.jpg"
+        },
+        "zh-hant": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-zhTW_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-c9157b96.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-zhTW_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-29f17d10.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-zhTW_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-9b66ac96.jpg"
+        },
+        "pt-BR": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-PT-BR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-0d56be86.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-PT-BR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-8e0376b1.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-PT-BR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-f3f67a30.jpg"
+        },
+        "zh-hans": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-zhCN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-5b00b417.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-zhCN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-8c24b54c.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-zhCN_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-0c912c6b.jpg"
+        },
+        "it": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-IT_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-47933d21.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-IT_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-57f80342.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-IT_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-01ed1a23.jpg"
+        },
+        "fr": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-FR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-67630fb5.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-FR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-e4490069.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-FR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-5884a17d.jpg"
+        },
+        "es": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-ES-ES_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-5dffdc1b.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-ES-ES_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-a0857105.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-ES-ES_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-8838866e.jpg"
+        },
+        "ar": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-AR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-97956414.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-AR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-9aa30022.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-AR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-15fe3763.jpg"
+        },
+        "vi": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-VI_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-a4fef15b.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-VI_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-9cfd7ca8.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-VI_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-02f7dba7.jpg"
+        },
+        "th": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-TH_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-6d47fb58.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-TH_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-acbb7e6b.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-TH_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-4d1881e3.jpg"
+        },
+        "ja": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-JP_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-eec13634.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-JP_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-3c25b36b.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-JP_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-eec13634.jpg"
+        },
+        "id": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-ID_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-ecacd604.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-ID_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-14eff864.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-ID_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-9b536cb6.jpg"
+        },
+        "pl": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-PL_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-e9e849a4.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-PL_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-d9ff5a4a.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-PL_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-c1eb8495.jpg"
+        },
+        "es-419": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-ES-MX_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-3496f7f9.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-ES-MX_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-6f7ac78f.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-ES-MX_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-a064fb6a.jpg"
+        },
+        "tr": {
+          "url_s": "https://cdn2.unrealengine.com/links-admin-TR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_480x270-7f51152f.jpg",
+          "url_m": "https://cdn2.unrealengine.com/links-admin-TR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_640x360-9fdfc7e7.jpg",
+          "url": "https://cdn2.unrealengine.com/links-admin-TR_FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_1920x1080-5ce55e09.jpg"
+        }
+      },
+      "alt_title": {
+        "de": "OUT OF TIME",
+        "ru": "\u0412\u0420\u0415\u041c\u042f \u041d\u0410 \u0418\u0421\u0425\u041e\u0414\u0415",
+        "ko": "\uc2dc\uac04 \uc885\ub8cc",
+        "zh-hant": "\u523b\u4e0d\u5bb9\u7f13",
+        "zh-hans": "\u523b\u4e0d\u5bb9\u7de9",
+        "pt-BR": "SEM TEMPO",
+        "it": "TEMPO SCADUTO",
+        "fr": "REQUIEM",
+        "es": "SIN TIEMPO",
+        "ar": "\u0646\u0647\u0627\u064a\u0629 \u0627\u0644\u0648\u0642\u062a",
+        "vi": "\u0110I\u1ec2M H\u1ea0N TH\u1edcI GIAN",
+        "th": "\u0e19\u0e32\u0e17\u0e35\u0e27\u0e34\u0e01\u0e24\u0e15",
+        "ja": "\u30bf\u30a4\u30e0\u30ea\u30df\u30c3\u30c8",
+        "id": "BERPACU DENGAN WAKTU",
+        "pl": "WY\u015aCIG Z CZASEM",
+        "es-419": "SIN TIEMPO",
+        "tr": "ZAMAN T\u00dcKEN\u0130YOR"
+      },
+      "hero_background_image_urls": {
+        "url": "https://cdn2.unrealengine.com/cdn-uploader-FNBR_43-11_HypeWhale_KeyArt_DiscoverTile_Artwork_-1920x1080-6a82091c.jpg"
+      },
+      "alt_tagline": {
+        "de": "DAS ENDE HAT SICH NOCH NIE SO GUT ANGEH\u00d6RT",
+        "ru": "\u0424\u0418\u041d\u0410\u041b \u0415\u0429\u0401 \u041d\u0418\u041a\u041e\u0413\u0414\u0410 \u041d\u0415 \u0417\u0412\u0423\u0427\u0410\u041b \u0422\u0410\u041a \u0425\u041e\u0420\u041e\u0428\u041e",
+        "ko": "\ub9c8\uc9c0\ub9c9 \uc5ec\uc6b4\uae4c\uc9c0, \uc644\ubcbd\ud558\uac8c",
+        "zh-hant": "\u843d\u5e55\u4e4b\u58f0 \u7a7a\u524d\u7edd\u5531",
+        "zh-hans": "\u7d42\u7d50\u6642\u523b \u8f5f\u7136\u594f\u97ff",
+        "pt-BR": "O FIM, EM ALTO E BOM SOM",
+        "it": "LA FINE NON HA MAI SUONATO COS\u00cc BENE",
+        "fr": "LA FIN N'A JAMAIS AUSSI BIEN SONN\u00c9",
+        "es": "EL FIN NUNCA SON\u00d3 TAN BIEN",
+        "ar": "\u0646\u0647\u0627\u064a\u0629 \u062a\u0637\u0631\u0628 \u0644\u0647\u0627 \u0627\u0644\u0622\u0630\u0627\u0646",
+        "vi": "H\u1ed2I K\u1ebeT TH\u0102NG HOA H\u01a0N BAO GI\u1edc H\u1ebeT",
+        "th": "\u0e1a\u0e17\u0e2a\u0e23\u0e38\u0e1b\u0e17\u0e35\u0e48\u0e22\u0e34\u0e48\u0e07\u0e43\u0e2b\u0e0d\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e40\u0e17\u0e48\u0e32\u0e17\u0e35\u0e48\u0e40\u0e04\u0e22\u0e21\u0e35\u0e21\u0e32\u0e01\u0e33\u0e25\u0e31\u0e07\u0e23\u0e2d\u0e04\u0e38\u0e13\u0e2d\u0e22\u0e39\u0e48",
+        "ja": "\u53f2\u4e0a\u6700\u9ad8\u306e\"\u30e9\u30b9\u30c8\"\u304c\u5f85\u3063\u3066\u3044\u308b",
+        "id": "SUNGGUH AKHIR YANG MEMANJAKAN TELINGA",
+        "pl": "KONIEC NIGDY NIE BRZMIA\u0141 TAK DOBRZE",
+        "es-419": "EL FIN NUNCA SON\u00d3 TAN BIEN",
+        "tr": "SON H\u0130\u00c7 BU KADAR G\u00dcZEL OLMAMI\u015eTI"
+      },
+      "product_tag": "Product.HypeWhale",
+      "tagline": "THE END HAS NEVER SOUNDED SO GOOD"
+    },
+    "version": 1,
+    "active": true,
+    "disabled": false,
+    "created": "2026-07-16T20:35:11.114Z",
+    "published": "2026-07-16T20:35:11.114Z",
+    "updated": "2026-11-28T19:55:00.066Z",
+    "descriptionTags": [],
+    "moderationStatus": "Approved",
+    "lastActivatedDate": "2026-07-16T20:35:11.118Z",
+    "discoveryIntent": "PUBLIC",
+    "linkState": "LIVE"
+  },
+  {
+    "namespace": "fn",
+    "accountId": "epic",
+    "creatorName": "Epic",
     "mnemonic": "ref_settings_hero_20261015_2e23b6f1",
     "linkType": "Reference",
     "metadata": {
@@ -2642,14 +2874,14 @@
       "frontend_plugin": "FigmentFrontend",
       "aspot_title": "Fortnite OG: Unvaulting Event",
       "pop_out_image_urls": {
-            "url": "https://cdn2.unrealengine.com/cdn-uploader-FN_OG_C1S8_40-10_DarkVoyager_ASpot_Foreground_%281%29-1096x384-07aef0ef.png"
-        },
-        "background_image_urls": {
-            "url": "https://cdn2.unrealengine.com/cdn-uploader-FN_OG_C1S8_40-10_DarkVoyager_ASpot_Background_(1)-1760x352-830aff73.png"
-        },
+        "url": "https://cdn2.unrealengine.com/cdn-uploader-FN_OG_C1S8_40-10_DarkVoyager_ASpot_Foreground_%281%29-1096x384-07aef0ef.png"
+      },
+      "background_image_urls": {
+        "url": "https://cdn2.unrealengine.com/cdn-uploader-FN_OG_C1S8_40-10_DarkVoyager_ASpot_Background_(1)-1760x352-830aff73.png"
+      },
       "lobby_background_image_urls": {
-            "url": "http://localhost:5595/cdn2-unrealengine/cdn-uploader-MKARTFNOGC1S8LobbyBG_ltg_v4.1-no-overlay_size-e7725d6c.jpg"
-        },
+        "url": "http://localhost:5595/cdn2-unrealengine/cdn-uploader-MKARTFNOGC1S8LobbyBG_ltg_v4.1-no-overlay_size-e7725d6c.jpg"
+      },
       "matchmakingV2": {
         "allowSquadFillOption": true,
         "allowJoinInProgress": false,
@@ -3022,7 +3254,7 @@
       "image_url": "https://cdn2.unrealengine.com/cdn-uploader-FNECO_37-50_BR14_BrutalBulwark_Screenshot_DiscoverPlaylistTile_-1920x1080-43a8099c.jpg",
       "product_tag": "Product.ForbiddenFruit.NoBuild",
       "tagline": "32 Players. Small Map. Fast Games. Zero Build. Rack up eliminations and survive storm circles to increase your Blitz Level, which grants powerful loot as you level up!",
-       "image_urls": {
+      "image_urls": {
         "url_s": "https://cdn2.unrealengine.com/cdn-uploader-FNECO_37-50_BR14_BrutalBulwark_Screenshot_DiscoverPlaylistTile_-1920x1080-43a8099c.jpg",
         "url_m": "https://cdn2.unrealengine.com/cdn-uploader-FNECO_37-50_BR14_BrutalBulwark_Screenshot_DiscoverPlaylistTile_-1920x1080-43a8099c.jpg",
         "url": "https://cdn2.unrealengine.com/cdn-uploader-FNECO_37-50_BR14_BrutalBulwark_Screenshot_DiscoverPlaylistTile_-1920x1080-43a8099c.jpg"
