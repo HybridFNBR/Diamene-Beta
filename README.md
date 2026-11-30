@@ -28,5 +28,5 @@ FYI: it uses the gin web framework https://github.com/gin-gonic/gin
 
 
 ## Why is there 4+ detections on Virus Total?
-The Diamene Exe is packed with [UPX]("https://upx.github.io") to make the overall file size smaller you can unpack the exe with upx by using the "upx.exe -d :filename" command to unpack it and run through Virus Total
+The Diamene Exe is packed with [UPX](https://upx.github.io) to make the overall file size smaller you can unpack the exe with upx by using the "upx.exe -d :filename" command to unpack it and run through Virus Total
 it will be 0 https://www.virustotal.com/gui/file/7a1457d418c906cfec4bbed333fd370b2afcf748f8ee50a9825675361d770af9?nocache=1
