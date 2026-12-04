@@ -17,9 +17,9 @@ Config file:
 
 
 Party Chat Commands(only tested on latest):
-!pirateshopaccess - Triggers the Pirate Shop Access pop up
-!givecosmetic :cosmeticid - gift your self a chosen cosmetic (Example: !givecosmetic AthenaCharacter:Character_JadeTowelGloss)
-!setvbucks :numberHere - Set the number of vbucks you have (Example: !setvbucks 900000)
+- !pirateshopaccess - Triggers the Pirate Shop Access pop up
+- !givecosmetic :cosmeticid - gift your self a chosen cosmetic (Example: !givecosmetic AthenaCharacter:Character_JadeTowelGloss)
+- !setvbucks :numberHere - Set the number of vbucks you have (Example: !setvbucks 900000)
 
 ## Shop Files for different versions:
 - "Shopv1.json" | fortnite "Cert" - Ch1S6(6.31)
