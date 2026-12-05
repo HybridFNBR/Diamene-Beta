@@ -15,6 +15,12 @@ Config file:
 - CH1S10 Beacons
 - Various Other Map Changes aswell
 
+
+Party Chat Commands(only tested on latest):
+- !pirateshopaccess - Triggers the Pirate Shop Access pop up
+- !givecosmetic :cosmeticid - gift your self a chosen cosmetic (Example: !givecosmetic AthenaCharacter:Character_JadeTowelGloss)
+- !setvbucks :numberHere - Set the number of vbucks you have (Example: !setvbucks 900000)
+
 ## Shop Files for different versions:
 - "Shopv1.json" | fortnite "Cert" - Ch1S6(6.31)
 - "ShopV2.json" | Chapter 1(7.00) - Chapter 4(26.20)
