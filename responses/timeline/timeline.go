@@ -92,6 +92,16 @@ func Timeline(r *gin.Engine) {
 				ActiveUntil: "9999-12-01T21:10:00.000Z",
 				ActiveSince: "2020-11-21T07:00:00.000Z",
 			},
+			types.FEventRecord{
+				EventType:   "Ch8S1_Sprites_SeasonStartEnd",
+				ActiveUntil: "9999-12-01T21:10:00.000Z",
+				ActiveSince: "2020-11-21T07:00:00.000Z",
+			},
+			types.FEventRecord{
+				EventType:   "Ch8S1_Sprites_SeasonStartEnd",
+				ActiveUntil: "9999-12-01T21:10:00.000Z",
+				ActiveSince: "2020-11-21T07:00:00.000Z",
+			},
 		)
 		var versionEventFlags = map[string][]string{
 			"Cert": {
@@ -3385,6 +3395,77 @@ func Timeline(r *gin.Engine) {
 					},
 					types.FEventRecord{
 						EventType:   "Event_Delilah_PostCaptain",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+				)
+		}
+
+		if versionInfo.VersionGlobal == 44 {
+			calendar.Channels["client-events"].States[0].ActiveEvents =
+				append(calendar.Channels["client-events"].States[0].ActiveEvents,
+					types.FEventRecord{
+						EventType:   "EventFlag.MasteryProgressionTrack_S44",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_Start",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_02",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_03",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_04",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_05",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_06",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_07",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_08",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_09",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_10",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.S44_Weeklies_11",
+						ActiveUntil: "9999-12-01T21:10:00.000Z",
+						ActiveSince: "2020-11-21T07:00:00.000Z",
+					},
+					types.FEventRecord{
+						EventType:   "EventFlag.Narrative_S44",
 						ActiveUntil: "9999-12-01T21:10:00.000Z",
 						ActiveSince: "2020-11-21T07:00:00.000Z",
 					},
