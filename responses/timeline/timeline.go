@@ -5136,8 +5136,8 @@ func Timeline(r *gin.Engine) {
 
 		calendar.Channels["client-events"].States[0].State["seasonNumber"] = versionInfo.VersionGlobal
 		calendar.Channels["client-events"].States[0].State["seasonTemplateId"] = fmt.Sprintf("AthenaSeason:athenaseason%d", versionInfo.VersionGlobal)
-		calendar.Channels["client-events"].States[0].State["dailyStoreEnd"] = time.Now().UTC().Add(managers.Config.GeneralSettings.ItemShopRefreshInterval * time.Second).Format("2006-01-02T15:04:05.000Z")
-		calendar.Channels["client-events"].States[0].State["weeklyStoreEnd"] = time.Now().UTC().Add(managers.Config.GeneralSettings.ItemShopRefreshInterval * time.Second).Format("2006-01-02T15:04:05.000Z")
+		calendar.Channels["client-events"].States[0].State["dailyStoreEnd"] = time.Now().UTC().Add(managers.Config.ItemShopConfig.ItemShopRefreshInterval * time.Second).Format("2006-01-02T15:04:05.000Z")
+		calendar.Channels["client-events"].States[0].State["weeklyStoreEnd"] = time.Now().UTC().Add(managers.Config.ItemShopConfig.ItemShopRefreshInterval * time.Second).Format("2006-01-02T15:04:05.000Z")
 		clientEvents.CacheExpire = time.Now().UTC().Add(time.Duration(managers.Config.TimelineConfigs.TimelineRefreshInterval) * time.Second).Format("2006-01-02T15:04:05.000Z")
 
 		calendar.Channels["client-events"] = clientEvents

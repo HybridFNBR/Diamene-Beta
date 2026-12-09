@@ -66,6 +66,57 @@
       "AthenaCharacter:Character_JadeTowelHope"
     ]
   },
+  "ItemShopConfig":{
+    "ItemShopRefreshInterval": 30,
+    "bEnableCustomBillboardSections": false,
+    "CustomItemShopBillboard":[
+      {
+        "SectionId": "StartYourEngines",
+        "OfferSectionId": "Behemoth",
+        "StackRankValue": 99,
+        "ForegroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-character-1920x1080-8a2207011c93.png",
+        "BackgroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-bg-1920x1080-037e44ae3072.png",
+        "BodyImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-itemstack-update-512x96-65438a924b73.png",
+        "TitleImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-logo-686x341-93ab8e6a991d.png",
+        "Title": "Example Title",
+        "Subtitle": "Example Subtitle",
+        "ButtonText": "Cool Button Text",
+        "SectionDisplayName": "Cool Section Name",
+        "TitleColorA": "FFFFFF",
+        "TitleColorB": "FFFFFF"
+      },
+      {
+        "SectionId": "StartYourEngines",
+        "OfferSectionId": "Behemoth",
+        "StackRankValue": 99,
+        "ForegroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-character-1920x1080-8a2207011c93.png",
+        "BackgroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-bg-1920x1080-037e44ae3072.png",
+        "BodyImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-itemstack-update-512x96-65438a924b73.png",
+        "TitleImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-logo-686x341-93ab8e6a991d.png",
+        "Title": "Example Title",
+        "Subtitle": "Example Subtitle",
+        "ButtonText": "Cool Button Text",
+        "SectionDisplayName": "Cool Section Name",
+        "TitleColorA": "FFFFFF",
+        "TitleColorB": "FFFFFF"
+      },
+      {
+        "SectionId": "StartYourEngines",
+        "OfferSectionId": "Behemoth",
+        "StackRankValue": 99,
+        "ForegroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-character-1920x1080-8a2207011c93.png",
+        "BackgroundUrl": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-bg-1920x1080-037e44ae3072.png",
+        "BodyImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-itemstack-update-512x96-65438a924b73.png",
+        "TitleImage": "https://cdn3.unrealengine.com/billboard-kelplinencalcium-logo-686x341-93ab8e6a991d.png",
+        "Title": "Example Title",
+        "Subtitle": "Example Subtitle",
+        "ButtonText": "Cool Button Text",
+        "SectionDisplayName": "Cool Section Name",
+        "TitleColorA": "FFFFFF",
+        "TitleColorB": "FFFFFF"
+      }
+    ]
+  },
   "TimelineConfigs": {
     "TimelineRefreshInterval": 30,
     "CH1S9MechStages": {
