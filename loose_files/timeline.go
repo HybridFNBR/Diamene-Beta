@@ -20,7 +20,7 @@ func Timeline(r *gin.Engine) {
 		var calendar types.FCalendarDownload
 		versionInfo := managers.GetVersionInfo(c)
 
-		timeline, _ := os.ReadFile("./responses/timeline/timeline.json")
+		timeline, _ := os.ReadFile("./responses/timeline.json")
 		_ = json.Unmarshal(timeline, &calendar)
 
 		keychainFile, _ := os.ReadFile("./responses/keychain.json")
