@@ -1,5 +1,6 @@
-package timeline
+package loosefiles
 
+// DO NOT EDIT THE PACKAGE NAME OR IT WILL NOT LOAD
 import (
 	"Diamene/managers"
 	"Diamene/types"
@@ -23,12 +24,12 @@ func Timeline(r *gin.Engine) {
 		_ = json.Unmarshal(timeline, &calendar)
 
 		keychainFile, _ := os.ReadFile("./responses/keychain.json")
-		_ = json.Unmarshal(keychainFile, &managers.Keychain)
+		_ = json.Unmarshal(keychainFile, &Keychain)
 
 		clientEvents := calendar.Channels["client-events"]
 
 		if managers.Config.GeneralSettings.BRefreshKeychainViaTimeline == true {
-			managers.CompareAndUpdateKeychain()
+			CompareAndUpdateKeychain()
 		}
 
 		var CertVersions = map[int]int{
@@ -5144,7 +5145,7 @@ func Timeline(r *gin.Engine) {
 		calendar.CurrentTime = time.Now().UTC().Format("2006-01-02T15:04:05.000Z")
 
 		tk := calendar.Channels["tk"]
-		calendar.Channels["tk"].States[0].State["k"] = managers.Keychain
+		calendar.Channels["tk"].States[0].State["k"] = Keychain
 		tk.CacheExpire = clientEvents.CacheExpire
 		calendar.Channels["tk"] = tk
 
