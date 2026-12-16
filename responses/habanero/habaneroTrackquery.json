@@ -1,0 +1,18 @@
+[
+    {
+        "gameId": "fortnite",
+        "trackguid": "OiK9k9",
+        "rankingType": "ranked-br",
+        "beginTime": "2023-11-02T07:00:18Z",
+        "endTime": "2025-01-01T07:00:17Z",
+        "divisionCount": 18
+    },
+    {
+        "gameId": "fortnite",
+        "trackguid": "hEKWqj",
+        "rankingType": "ranked-zb",
+        "beginTime": "2023-11-02T07:00:18Z",
+        "endTime": "2025-01-01T07:00:17Z",
+        "divisionCount": 18
+    }
+]
