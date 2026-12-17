@@ -1,6 +1,5 @@
 package loosefiles
 
-// DO NOT EDIT THE PACKAGE NAME OR IT WILL NOT LOAD
 import (
 	"Diamene/managers"
 	"Diamene/types"
@@ -15,6 +14,7 @@ import (
 	"github.com/goccy/go-json"
 )
 
+// DO NOT EDIT THE FUNC NAME OR THE PACKAGE NAME OR IT WILL NOT LOAD
 func Timeline(r *gin.Engine) {
 	r.GET("/fortnite/api/calendar/v1/timeline", func(c *gin.Context) {
 		var calendar types.FCalendarDownload
@@ -1242,6 +1242,10 @@ func Timeline(r *gin.Engine) {
 			"43.11|43.12": {
 				"HW_Countdown", //Out of time Event Countcown
 				"NN1",          //Fortnite OG: End Event Countdown
+			},
+
+			"44.10": {
+				"EventFlag.S44_WinterFestTab", //Winterfest Tab 2026
 			},
 		}
 
