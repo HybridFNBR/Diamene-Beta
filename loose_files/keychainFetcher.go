@@ -1,6 +1,5 @@
 package loosefiles
 
-// DO NOT EDIT THE PACKAGE NAME OR IT WILL NOT LOAD
 import (
 	"Diamene/managers"
 	"fmt"
@@ -13,6 +12,7 @@ import (
 
 var Keychain []string
 
+// DO NOT EDIT THE FUNC NAME OR THE PACKAGE NAME OR IT WILL NOT LOAD
 func CompareAndUpdateKeychain() {
 	keychainFile, _ := os.ReadFile("./responses/keychain.json")
 	_ = json.Unmarshal(keychainFile, &Keychain)
