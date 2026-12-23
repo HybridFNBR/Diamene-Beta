@@ -20,6 +20,8 @@ Party Chat Commands(latest - 27.11(maybe lower)):
 - !pirateshopaccess - Triggers the Pirate Shop Access pop up
 - !givecosmetic :cosmeticid - gift your self a chosen cosmetic (Example: !givecosmetic AthenaCharacter:Character_JadeTowelGloss)
 - !setvbucks :numberHere - Set the number of vbucks you have (Example: !setvbucks 900000)
+- !addeventflag :flaghere - add an EventFlag to the timeline (Example: !addeventflag heard0stone78hole65stick178feet)
+- !removeeventflag :flaghere - remove and EventFlag (Example: !removeeventflag heard0stone78hole65stick178feet)
 
 ## Shop Files for different versions:
 - "Shopv1.json" | fortnite "Cert" - Ch1S6(6.31)
