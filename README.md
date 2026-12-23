@@ -16,7 +16,7 @@ Config file:
 - Various Other Map Changes aswell
 
 
-Party Chat Commands(only tested on latest):
+Party Chat Commands(latest - 27.11(maybe lower)):
 - !pirateshopaccess - Triggers the Pirate Shop Access pop up
 - !givecosmetic :cosmeticid - gift your self a chosen cosmetic (Example: !givecosmetic AthenaCharacter:Character_JadeTowelGloss)
 - !setvbucks :numberHere - Set the number of vbucks you have (Example: !setvbucks 900000)
