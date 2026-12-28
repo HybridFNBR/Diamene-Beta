@@ -1,8 +1,128 @@
 {
-    "FortPlaylistAthena": {
-        "meta": {
-            "promotion": 3
-        },
-        "assets": {}
+  "FortTrapItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
     }
+  },
+  "FortCreativeGadgetItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortWeaponRangedItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortWeaponMeleeDualWieldItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "AthenaGadgetItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortCreativeWeaponMeleeItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortAmmoItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortCreativeActorCollection": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "DAD_CosmeticItemUserOptions": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortPlaylistAthena": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortWeaponMeleeItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortContextTrapItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortSmartBuildingItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortPlaysetItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortPlaysetGrenadeItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortDecoItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortPlaysetPropItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortResourceItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortBuildingItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortEditToolItemDefinition": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  },
+  "FortCreativeDiscoverySurface": {
+    "assets": {},
+    "meta": {
+      "promotion": 0
+    }
+  }
 }
