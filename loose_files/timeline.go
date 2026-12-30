@@ -928,9 +928,13 @@ func Timeline(r *gin.Engine) {
 			},
 
 			"21.50": {
-				"RainbowBus", //Rainbow Bus
-				"HB01",       //Hyper Bloom (Locked)
+				"HB01", //Hyper Bloom (Locked)
 			},
+
+			"21.51": {
+				"RainbowBus", //Rainbow Bus
+			},
+
 			"22.00": {
 				"FNBD05",         // Fortnite Birthday Map Changes
 				"BirthdayBus5th", // 5th Birthday Battle Bus
